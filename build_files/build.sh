@@ -12,9 +12,27 @@ cp -avf "/ctx/system_files"/. /
 # List of rpmfusion packages can be found here:
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
-# this installs a package from fedora repos
-dnf5 install -y tmux
+dnf5 remove -y \
+  btrfs-assistant \
+  btrfsmaintenance \
+  btrfs-progs \
+  cardwire \
+  cardwire-gui \
+  lutris \
+  waydroid-nvidia \
+  waydroid-nvidia-selinux
 
+rm -f \
+  bbrew.desktop \
+  btrfs-assistant.desktop \
+  cardwire-gui.desktop \
+  discourse.desktop \
+  net.lutris.Lutris1.desktop \
+  net.lutris.Lutris.desktop \
+  waydroid.app.install.desktop \
+  waydroid-container-restart.desktop \
+  Waydroid.desktop \
+  waydroid.market.desktop
 # Use a COPR Example:
 #
 # dnf5 -y copr enable ublue-os/staging
